@@ -68,7 +68,7 @@ INSERT INTO `django_app_project` (`name`, `image`, `constraint`, `created_date`,
 ```
 
 ### add swap
-```
+```shell
 $ free -m
 $ sudo fallocate -l 512M /swapfile
 $ sudo chmod 600 /swapfile
