@@ -66,3 +66,14 @@ INSERT INTO `django_app_project` (`name`, `image`, `constraint`, `created_date`,
 ('Search DevOps', 'https://wonhee-image.s3.ap-northeast-2.amazonaws.com/devops.png', 'company', '2024-01-20 00:00:04', 'devops'),
 ('Portfolio', 'https://wonhee-image.s3.ap-northeast-2.amazonaws.com/portfolio.png', 'personal', '2024-01-20 00:00:05', 'portfolio');
 ```
+
+### add swap
+```
+$ free -m
+$ sudo fallocate -l 512M /swapfile
+$ sudo chmod 600 /swapfile
+$ sudo mkswap /swapfile
+$ sudo swapon /swapfile
+$ echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+$ free -m
+```
